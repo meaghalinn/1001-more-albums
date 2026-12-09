@@ -1,7 +1,7 @@
 {
   "id": "./",
   "name": "1001 More Albums",
-  "short_name": "1001 Albums",
+  "short_name": "1001 More Albums",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
